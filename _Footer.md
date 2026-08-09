@@ -1,1 +1,1 @@
-Test
+If any problems occur, open an issue on github. If you have any questions, ask them in the discussions.
