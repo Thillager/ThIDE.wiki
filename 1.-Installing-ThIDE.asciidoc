@@ -1,0 +1,10 @@
+. At first, you should find out which operation system you are using. 
+If you don't know and don't want to know that can be fine too, I will come to that later. 
+. Then go to the one of the github Releases of ThIDE. You should go with newest one, which is at https://github.com/Thillager/ThIDE/releases/newest
+. Then
+* If you don't know on which OS you are, download the .Jar
+* If you are on MacOS, download the .jar
+* If you are on Windows, download the .msi file
+* If you are on a Debian based Linux distribution, download the .deb installer
+* In any other case, or if you just want to, download the .Jar file
+
