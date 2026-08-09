@@ -1,4 +1,4 @@
-I will explain this process with TBuild, because it ist the buildtool of my choice, all the steps in ThIDE are probably the same, for everything buildtool related please check out the docs of the buildtool of your choice.
+I will explain this process with TBuild, because it is the buildtool of my choice, all the steps in ThIDE are probably the same, for everything buildtool related please check out the docs of the buildtool of your choice.
 
 . First open ThIDE
 . If you want to start with a configured and custimized enviroment, check out the settings page First and come back here afterwards
@@ -8,7 +8,7 @@ I will explain this process with TBuild, because it ist the buildtool of my choi
 . As soon as the download is finished TBuild should open up. If not, press the TBuild button again. In TBuild press the "init" button.
 . Go back to ThIDE, and right click in the file tree on the left. Then press refresh. You should now see a file structure
 . Open /src/main/java/Main.java
-This is your preconfigured Main file. You can change it by changing the word "Main" in the topbar, at "Main clas"
+This is your preconfigured Main file. You can change it by changing the word "Main" in the topbar, at "Main class"
 . Now have fun coding!
 
 
