@@ -17,7 +17,7 @@ ThIDE currently needs you to use a specific file structure. It is
 
 <pre><code>
 root/
-├── src/                      # Source code
+├── src/                       # Source code
 │   └── main/
 │       └── java/              # Java source files
 │       └── resources/         # Resources
