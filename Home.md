@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the **ThIDE** wiki!
 Here you will learn, how to use, configure and customize your new, lightweight and easy to use IDE.
-The documentation exists both in English and in German.
+The documentation exists currently in English and soon also in German.
 
 # Existing pages
 - Settings
@@ -14,7 +14,7 @@ https://github.com/Thillager/ThIDE/wiki/Installing-ThIDE
 https://github.com/Thillager/ThIDE/wiki/First-project
 
 - Custimization
-https://github.com/Thillager/ThIDE/wiki/Custimisation
+https://github.com/Thillager/ThIDE/wiki/Customisation
 
 
 
