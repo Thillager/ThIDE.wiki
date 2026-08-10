@@ -30,6 +30,6 @@ If you have problems with the UI appearing weird or broken, or you don‘t have 
 There will come many new things to the settings, so it can happen, that there is missing some information about a new setting for some days. I am really sorry for such behavior, but I will fo my best to work with my limited resources.
 
 
-*1 0. Customization
+*1 Customization https://github.com/Thillager/ThIDE/wiki/Customization
 
-*2 0. Hardware
+*2 Hardware
