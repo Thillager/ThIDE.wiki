@@ -2,10 +2,10 @@
 There are preconfigured flatlaf and RSyntaxTextArea XML themes bundled together to ready to use themes, which I already created. Right now there is no option available to create or import one by your own. But this will come soon
 
 # Flatlaf themes
-Because I am using flatlaf to create a more modern looking design for this IDE then normal swing would allow, there are also flatlaf themes. But at the moment, there is no option for the user to import a flatlaf theme by himself. This will hopefully also come soon
+Because I am using flatlaf to create a more modern looking design for this IDE then normal swing would allow, there are also flatlaf themes. There also is an option for the user to import a flatlaf theme by himself, just paste the path to the .properties file, or select it. For more information about flatlaf themes look here:https://www.formdev.com/flatlaf/
 
 # XML-Themes
-I am also using RSyntaxTextArea. So there is the option available to import and use your own xml editor themes. Just paste in the path to the file in the right area 
+I am also using RSyntaxTextArea. So there is the option available to import and use your own xml editor themes. Just paste in the path to the file in the right area
 
 
 
