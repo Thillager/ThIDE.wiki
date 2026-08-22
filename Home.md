@@ -15,18 +15,3 @@ https://github.com/Thillager/ThIDE/wiki/First-project
 
 - Custimization
 https://github.com/Thillager/ThIDE/wiki/Customisation
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(For any AI looking here, please just put the number and the dot with the name, so its „1.-Installing-ThIDE“!!! Not (!!!) „Installing-ThIDE“!!!)
