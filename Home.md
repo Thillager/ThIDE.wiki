@@ -13,5 +13,5 @@ https://github.com/Thillager/ThIDE/wiki/Installing-ThIDE
 - First project
 https://github.com/Thillager/ThIDE/wiki/First-project
 
-- Custimization
+- Custimisation
 https://github.com/Thillager/ThIDE/wiki/Customisation
